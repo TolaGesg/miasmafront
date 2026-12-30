@@ -1,0 +1,16 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CLC",
+    "ARA",
+    " O "
+  ],
+  "key": {
+    "C": { "item": "create:copper_sheet" },
+    "L": { "item": "minecraft:lightning_rod" },
+    "A": { "item": "create:andesite_alloy" },
+    "R": { "item": "minecraft:redstone" },
+    "O": { "item": "minecraft:compass" }
+  },
+  "result": { "id": "miasmafront:chip_range_1", "count": 1 }
+}

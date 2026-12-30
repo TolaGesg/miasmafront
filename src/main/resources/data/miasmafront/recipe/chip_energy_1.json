@@ -1,0 +1,16 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CAC",
+    "LRL",
+    " K "
+  ],
+  "key": {
+    "C": { "item": "create:copper_sheet" },
+    "A": { "item": "create:andesite_alloy" },
+    "L": { "item": "minecraft:lapis_lazuli" },
+    "R": { "item": "minecraft:redstone" },
+    "K": { "item": "minecraft:dried_kelp" }
+  },
+  "result": { "id": "miasmafront:chip_energy_1", "count": 1 }
+}

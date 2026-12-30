@@ -1,0 +1,70 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "miasmafront:block/miasma_condenser_side",
+    "top": "miasmafront:block/miasma_condenser_top",
+    "bottom": "miasmafront:block/miasma_condenser_bottom",
+    "front": "miasmafront:block/miasma_condenser_front",
+    "back": "miasmafront:block/miasma_condenser_side",
+    "side": "miasmafront:block/miasma_condenser_side"
+  },
+  "elements": [
+    {
+      "name": "main_body",
+      "from": [0, 3, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 13], "texture": "#front", "cullface": "north" },
+        "south": { "uv": [0, 0, 16, 13], "texture": "#back", "cullface": "south" },
+        "west":  { "uv": [0, 0, 16, 13], "texture": "#side", "cullface": "west" },
+        "east":  { "uv": [0, 0, 16, 13], "texture": "#side", "cullface": "east" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#top", "cullface": "up" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#bottom" }
+      }
+    },
+    {
+      "name": "foot_north",
+      "from": [0, 0, 0],
+      "to": [16, 3, 4],
+      "faces": {
+        "north": { "uv": [0, 13, 16, 16], "texture": "#front", "cullface": "north" },
+        "south": { "uv": [0, 13, 16, 16], "texture": "#bottom" },
+        "west":  { "uv": [0, 13, 4, 16], "texture": "#side", "cullface": "west" },
+        "east":  { "uv": [12, 13, 16, 16], "texture": "#side", "cullface": "east" },
+        "down":  { "uv": [0, 12, 16, 16], "texture": "#bottom", "cullface": "down" }
+      }
+    },
+    {
+      "name": "foot_south",
+      "from": [0, 0, 12],
+      "to": [16, 3, 16],
+      "faces": {
+        "north": { "uv": [0, 13, 16, 16], "texture": "#bottom" },
+        "south": { "uv": [0, 13, 16, 16], "texture": "#back", "cullface": "south" },
+        "west":  { "uv": [12, 13, 16, 16], "texture": "#side", "cullface": "west" },
+        "east":  { "uv": [0, 13, 4, 16], "texture": "#side", "cullface": "east" },
+        "down":  { "uv": [0, 0, 16, 4], "texture": "#bottom", "cullface": "down" }
+      }
+    },
+    {
+      "name": "foot_west",
+      "from": [0, 0, 4],
+      "to": [4, 3, 12],
+      "faces": {
+        "west": { "uv": [4, 13, 12, 16], "texture": "#side", "cullface": "west" },
+        "east": { "uv": [4, 13, 12, 16], "texture": "#bottom" },
+        "down": { "uv": [0, 4, 4, 12], "texture": "#bottom", "cullface": "down" }
+      }
+    },
+    {
+      "name": "foot_east",
+      "from": [12, 0, 4],
+      "to": [16, 3, 12],
+      "faces": {
+        "west": { "uv": [4, 13, 12, 16], "texture": "#bottom" },
+        "east": { "uv": [4, 13, 12, 16], "texture": "#side", "cullface": "east" },
+        "down": { "uv": [12, 4, 16, 12], "texture": "#bottom", "cullface": "down" }
+      }
+    }
+  ]
+}

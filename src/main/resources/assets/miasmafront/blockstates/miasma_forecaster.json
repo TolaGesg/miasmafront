@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "miasmafront:block/miasma_forecaster" },
+    "facing=south": { "model": "miasmafront:block/miasma_forecaster", "y": 180 },
+    "facing=west":  { "model": "miasmafront:block/miasma_forecaster", "y": 270 },
+    "facing=east":  { "model": "miasmafront:block/miasma_forecaster", "y": 90 }
+  }
+}

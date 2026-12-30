@@ -1,0 +1,16 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "XCX",
+    "E E"
+  ],
+  "key": {
+    "S": { "item": "create:sturdy_sheet" },
+    "N": { "item": "minecraft:netherite_scrap" },
+    "X": { "item": "miasmafront:miasma_crystal" },
+    "C": { "item": "miasmafront:chip_range_3" },
+    "E": { "item": "minecraft:ender_eye" }
+  },
+  "result": { "id": "miasmafront:chip_range_4", "count": 1 }
+}

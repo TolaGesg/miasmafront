@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IEI",
+    "KPC",
+    "ASA"
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "E": { "item": "create:electron_tube" },
+    "K": { "item": "create:copper_casing" },
+    "P": { "item": "create:propeller" },
+    "C": { "item": "create:copper_sheet" },
+    "A": { "item": "create:andesite_alloy" },
+    "S": { "item": "create:shaft" }
+  },
+  "result": { "id": "miasmafront:miasma_condenser", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "miasmafront:block/air_diffuser_top",
+    "bottom": "miasmafront:block/air_diffuser_bottom",
+    "side": "miasmafront:block/air_diffuser_side"
+  }
+}

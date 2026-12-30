@@ -1,0 +1,12 @@
+﻿{
+  "variants": {
+    "facing=north,active=false": { "model": "miasmafront:block/purifier_t3_off" },
+    "facing=south,active=false": { "model": "miasmafront:block/purifier_t3_off", "y": 180 },
+    "facing=west,active=false":  { "model": "miasmafront:block/purifier_t3_off", "y": 270 },
+    "facing=east,active=false":  { "model": "miasmafront:block/purifier_t3_off", "y": 90 },
+    "facing=north,active=true":  { "model": "miasmafront:block/purifier_t3_on" },
+    "facing=south,active=true":  { "model": "miasmafront:block/purifier_t3_on", "y": 180 },
+    "facing=west,active=true":   { "model": "miasmafront:block/purifier_t3_on", "y": 270 },
+    "facing=east,active=true":   { "model": "miasmafront:block/purifier_t3_on", "y": 90 }
+  }
+}

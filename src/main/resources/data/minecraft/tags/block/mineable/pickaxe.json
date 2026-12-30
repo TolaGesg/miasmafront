@@ -1,0 +1,11 @@
+﻿{
+  "replace": false,
+  "values": [
+    "miasmafront:purifier_t1",
+    "miasmafront:purifier_t2",
+    "miasmafront:purifier_t3",
+    "miasmafront:miasma_forecaster",
+    "miasmafront:miasma_condenser",
+    "miasmafront:air_diffuser"
+  ]
+}

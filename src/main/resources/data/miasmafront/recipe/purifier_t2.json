@@ -1,0 +1,18 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CEC",
+    "PFP",
+    "KGW"
+  ],
+  "key": {
+    "C": { "item": "create:copper_sheet" },
+    "E": { "item": "create:encased_fan" },
+    "P": { "item": "create:fluid_pipe" },
+    "F": { "item": "miasmafront:treated_filter" },
+    "K": { "item": "create:copper_casing" },
+    "G": { "item": "create:cogwheel" },
+    "W": { "item": "create:copper_casing" }
+  },
+  "result": { "id": "miasmafront:purifier_t2", "count": 1 }
+}

@@ -1,0 +1,15 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IEI",
+    "BCB",
+    "   "
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "E": { "item": "create:electron_tube" },
+    "B": { "item": "minecraft:blaze_powder" },
+    "C": { "item": "miasmafront:chip_strength_1" }
+  },
+  "result": { "id": "miasmafront:chip_strength_2", "count": 1 }
+}

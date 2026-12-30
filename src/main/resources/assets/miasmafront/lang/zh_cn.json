@@ -1,0 +1,73 @@
+{
+  "itemGroup.miasmafront": "毒雾防线",
+
+  "block.miasmafront.purifier_t1": "安山大气净化机",
+  "block.miasmafront.purifier_t2": "铜制增压净化机",
+  "block.miasmafront.purifier_t3": "黄铜核心净化机",
+  "block.miasmafront.miasma_forecaster": "气压预警仪",
+  "block.miasmafront.miasma_condenser": "毒雾冷凝器",
+  "block.miasmafront.air_diffuser": "净气导流风口",
+
+  "item.miasmafront.air_filter": "活性炭滤芯",
+  "item.miasmafront.treated_filter": "复合中和滤罐",
+  "item.miasmafront.catalytic_canister": "高能催化滤罐",
+
+  "item.miasmafront.chip_energy_1": "一级节能芯片",
+  "item.miasmafront.chip_energy_2": "二级节能芯片",
+  "item.miasmafront.chip_energy_3": "三级节能芯片",
+  "item.miasmafront.chip_energy_4": "四级节能芯片",
+
+  "item.miasmafront.chip_range_1": "一级扩域芯片",
+  "item.miasmafront.chip_range_2": "二级扩域芯片",
+  "item.miasmafront.chip_range_3": "三级扩域芯片",
+  "item.miasmafront.chip_range_4": "四级扩域芯片",
+
+  "item.miasmafront.chip_strength_1": "一级增压芯片",
+  "item.miasmafront.chip_strength_2": "二级增压芯片",
+  "item.miasmafront.chip_strength_3": "三级增压芯片",
+  "item.miasmafront.chip_strength_4": "四级增压芯片",
+
+  "item.miasmafront.gas_mask_t1": "简易防毒面具",
+  "item.miasmafront.gas_mask_t2": "制式防毒面具",
+  "item.miasmafront.gas_mask_t3": "重型密封面罩",
+  "item.miasmafront.miasma_detector": "便携式毒雾监测仪",
+  "item.miasmafront.miasma_crystal": "瘴气结晶",
+  "item.miasmafront.purifying_flare": "发烟净雾棒",
+  "item.miasmafront.purifying_canister": "增压净雾罐",
+  "item.miasmafront.catalytic_beacon": "催化净雾信标",
+
+  "tooltip.miasmafront.fuel_tiers.t1_t2": "安山 / 铜制净化机，全系列面具",
+  "tooltip.miasmafront.fuel_tiers.t1_t2_t3": "全系列净化机，制式及以上面具",
+  "tooltip.miasmafront.fuel_tiers.t2_t3": "铜制 / 黄铜净化机，重型密封面罩",
+  "tooltip.miasmafront.air_filter_extra": "填充颗粒活性炭的标准工业滤毒罐。",
+  "tooltip.miasmafront.treated_filter_extra": "浸渍中和药剂的复合滤罐，可过滤高腐蚀毒雾。",
+  "tooltip.miasmafront.catalytic_canister_extra": "注入高能燃油催化的重工滤罐，专为极端毒雾设计。",
+
+  "curios.identifier.gas_mask": "防毒面具",
+  "curios.identifier.miasma_detector": "毒雾监测仪",
+
+  "message.miasmafront.mask_auto_reloaded": "防毒面具已自动更换备用滤材（剩余 %s 个）",
+  "message.miasmafront.alert_low_fuel": "警告：附近大气净化机燃料不足 2 分钟",
+  "message.miasmafront.alert_shutdown": "警报：大气净化机已停机，毒雾正在倒灌",
+  "message.miasmafront.storm_mask_breached": "强压蚀穿：毒暴中暴露在净气区之外，防毒面具失效且滤芯急剧腐蚀",
+
+  "jei.miasmafront.category.fuel": "大气净化耗材",
+  "jei.miasmafront.category.fluid_boost": "黄铜核心流体增幅",
+  "jei.miasmafront.info.purifier": "大气净化机需从底部接入传动杆驱动（安山需 16 RPM，铜制需 32 RPM，黄铜核心需 64 RPM）。顶部与左右侧面可接入漏斗自动补充滤材；黄铜核心净化机背面可接入流体管道通入冷却水、岩浆、乙醇或柴油强化性能。手持扳手靠近可查看当前净化边界。",
+  "jei.miasmafront.info.gas_mask": "防毒面具佩戴于饰品栏的独立防毒面具槽位中。额定防护由面具气密底座与当前滤材共同决定，超出额定等级每高 1 级消耗翻倍，滤芯耗尽前不会增加毒雾侵蚀。蚀骨毒暴期间暴露在净气区之外时面具会被强压蚀穿。",
+  "jei.miasmafront.info.chips": "一至四级节能、扩域、增压芯片均可安装于大气净化机的通用插槽中。扩域与增压芯片会提高运转能耗，搭配节能芯片可有效降低消耗。",
+
+  "gui.miasmafront.fuel": "滤材",
+  "gui.miasmafront.chips": "芯片插槽",
+  "gui.miasmafront.status.running": "净化运转中",
+  "gui.miasmafront.status.standby": "智能待机",
+  "gui.miasmafront.status.redstone": "红石已关停",
+  "gui.miasmafront.status.no_fuel": "缺少滤材",
+  "gui.miasmafront.status.low_rpm": "动力不足(需%sRPM)",
+  "gui.miasmafront.fluid.empty": "背面储罐（空）",
+  "gui.miasmafront.fluid.hint": "从背面管道通入冷却水、岩浆或燃油强化性能",
+  "gui.miasmafront.fluid.boost.water": "工业水冷：半径 +%s 格，能耗 ×%s",
+  "gui.miasmafront.fluid.boost.bio": "生物醇助燃：强度 +%s 级，半径 +%s 格",
+  "gui.miasmafront.fluid.boost.petro": "石化催化：强度 +%s 级，半径 +%s 格，能耗 ×%s",
+  "gui.miasmafront.fluid.boost.lava": "高温热解：强度 +%s 级，半径 +%s 格"
+}

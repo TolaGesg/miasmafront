@@ -1,0 +1,14 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "PFP",
+    " B "
+  ],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "P": { "item": "minecraft:blaze_powder" },
+    "F": { "item": "miasmafront:treated_filter" }
+  },
+  "result": { "id": "miasmafront:catalytic_canister", "count": 1 }
+}

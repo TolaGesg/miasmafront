@@ -1,0 +1,9 @@
+﻿{
+  "replace": false,
+  "values": [
+    "miasmafront:purifier_t1",
+    "miasmafront:purifier_t2",
+    "miasmafront:purifier_t3",
+    "miasmafront:air_diffuser"
+  ]
+}

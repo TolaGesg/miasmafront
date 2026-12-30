@@ -1,0 +1,16 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BPB",
+    "LCL",
+    " X "
+  ],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "P": { "item": "create:precision_mechanism" },
+    "L": { "item": "minecraft:lapis_block" },
+    "C": { "item": "miasmafront:chip_energy_2" },
+    "X": { "item": "miasmafront:miasma_crystal" }
+  },
+  "result": { "id": "miasmafront:chip_energy_3", "count": 1 }
+}

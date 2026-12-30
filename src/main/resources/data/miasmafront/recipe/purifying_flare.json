@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "miasmafront:air_filter" },
+    { "item": "create:copper_sheet" },
+    { "item": "minecraft:gunpowder" }
+  ],
+  "result": { "id": "miasmafront:purifying_flare", "count": 2 }
+}

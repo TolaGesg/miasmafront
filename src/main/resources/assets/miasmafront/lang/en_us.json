@@ -1,0 +1,73 @@
+{
+  "itemGroup.miasmafront": "Miasma Front",
+
+  "block.miasmafront.purifier_t1": "Andesite Air Purifier",
+  "block.miasmafront.purifier_t2": "Copper Pressurized Purifier",
+  "block.miasmafront.purifier_t3": "Brass Core Purifier",
+  "block.miasmafront.miasma_forecaster": "Barometric Forecaster",
+  "block.miasmafront.miasma_condenser": "Miasma Condenser",
+  "block.miasmafront.air_diffuser": "Purified Air Diffuser",
+
+  "item.miasmafront.air_filter": "Activated Carbon Filter",
+  "item.miasmafront.treated_filter": "Composite Neutralizing Canister",
+  "item.miasmafront.catalytic_canister": "Catalytic Canister",
+
+  "item.miasmafront.chip_energy_1": "Level 1 Efficiency Chip",
+  "item.miasmafront.chip_energy_2": "Level 2 Efficiency Chip",
+  "item.miasmafront.chip_energy_3": "Level 3 Efficiency Chip",
+  "item.miasmafront.chip_energy_4": "Level 4 Efficiency Chip",
+
+  "item.miasmafront.chip_range_1": "Level 1 Range Chip",
+  "item.miasmafront.chip_range_2": "Level 2 Range Chip",
+  "item.miasmafront.chip_range_3": "Level 3 Range Chip",
+  "item.miasmafront.chip_range_4": "Level 4 Range Chip",
+
+  "item.miasmafront.chip_strength_1": "Level 1 Boost Chip",
+  "item.miasmafront.chip_strength_2": "Level 2 Boost Chip",
+  "item.miasmafront.chip_strength_3": "Level 3 Boost Chip",
+  "item.miasmafront.chip_strength_4": "Level 4 Boost Chip",
+
+  "item.miasmafront.gas_mask_t1": "Makeshift Gas Mask",
+  "item.miasmafront.gas_mask_t2": "Standard Gas Mask",
+  "item.miasmafront.gas_mask_t3": "Heavy Sealed Visor",
+  "item.miasmafront.miasma_detector": "Portable Miasma Detector",
+  "item.miasmafront.miasma_crystal": "Miasma Crystal",
+  "item.miasmafront.purifying_flare": "Purifying Flare",
+  "item.miasmafront.purifying_canister": "Pressurized Purifying Canister",
+  "item.miasmafront.catalytic_beacon": "Catalytic Purifying Beacon",
+
+  "tooltip.miasmafront.fuel_tiers.t1_t2": "Andesite / Copper Purifier, All Gas Masks",
+  "tooltip.miasmafront.fuel_tiers.t1_t2_t3": "All Purifiers, Standard & Heavy Masks",
+  "tooltip.miasmafront.fuel_tiers.t2_t3": "Copper / Brass Purifier, Heavy Sealed Visor",
+  "tooltip.miasmafront.air_filter_extra": "Standard industrial filter packed with granular carbon.",
+  "tooltip.miasmafront.treated_filter_extra": "Neutralizing composite canister for corrosive miasma.",
+  "tooltip.miasmafront.catalytic_canister_extra": "Fuel-catalyzed heavy canister built for extreme miasma.",
+
+  "curios.identifier.gas_mask": "Gas Mask",
+  "curios.identifier.miasma_detector": "Miasma Detector",
+
+  "message.miasmafront.mask_auto_reloaded": "Gas mask auto-reloaded (Remaining: %s)",
+  "message.miasmafront.alert_low_fuel": "Warning: Nearby Air Purifier has under 2 minutes of fuel",
+  "message.miasmafront.alert_shutdown": "Alert: Air Purifier shut down, toxic miasma is returning",
+  "message.miasmafront.storm_mask_breached": "Pressure breach: gas mask failed outside purifier shield and is corroding rapidly",
+
+  "jei.miasmafront.category.fuel": "Purifier Filters",
+  "jei.miasmafront.category.fluid_boost": "Brass Core Fluid Boost",
+  "jei.miasmafront.info.purifier": "Drive from the bottom with a shaft (Andesite 16 RPM, Copper 32 RPM, Brass Core 64 RPM). Insert filters from top or sides. Brass Core accepts cooling water or fuel via its back port. Hold a wrench nearby to view the purification boundary.",
+  "jei.miasmafront.info.gas_mask": "Equip in the dedicated Gas Mask slot. Right-click with a compatible filter in inventory to refill; automatically reloads from inventory when depleted.",
+  "jei.miasmafront.info.chips": "Install Level 1-4 Efficiency, Range, or Boost chips into purifier slots to customize performance and consumption.",
+
+  "gui.miasmafront.fuel": "Filter",
+  "gui.miasmafront.chips": "Chip Slots",
+  "gui.miasmafront.status.running": "Running",
+  "gui.miasmafront.status.standby": "Standby",
+  "gui.miasmafront.status.redstone": "Redstone Off",
+  "gui.miasmafront.status.no_fuel": "No Filter",
+  "gui.miasmafront.status.low_rpm": "Low Speed (%s RPM)",
+  "gui.miasmafront.fluid.empty": "Rear Tank (Empty)",
+  "gui.miasmafront.fluid.hint": "Pipe water, lava, or fuel into back port for boost",
+  "gui.miasmafront.fluid.boost.water": "Water Cooling: +%s Rad, x%s Cost",
+  "gui.miasmafront.fluid.boost.bio": "Bio-Alcohol: +%s Str, +%s Rad",
+  "gui.miasmafront.fluid.boost.petro": "Petro-Catalytic: +%s Str, +%s Rad, x%s Cost",
+  "gui.miasmafront.fluid.boost.lava": "Pyrolysis: +%s Str, +%s Rad"
+}

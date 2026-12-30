@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "AFA",
+    "CSC"
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "P": { "item": "create:propeller" },
+    "A": { "item": "create:andesite_alloy" },
+    "F": { "item": "miasmafront:air_filter" },
+    "C": { "item": "create:andesite_casing" },
+    "S": { "item": "create:shaft" }
+  },
+  "result": { "id": "miasmafront:purifier_t1", "count": 1 }
+}

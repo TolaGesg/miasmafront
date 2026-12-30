@@ -1,0 +1,15 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IEI",
+    "GCG",
+    "   "
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "E": { "item": "create:electron_tube" },
+    "G": { "item": "create:golden_sheet" },
+    "C": { "item": "miasmafront:chip_energy_1" }
+  },
+  "result": { "id": "miasmafront:chip_energy_2", "count": 1 }
+}

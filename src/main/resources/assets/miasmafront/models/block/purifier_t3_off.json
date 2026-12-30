@@ -1,0 +1,6 @@
+{
+  "parent": "miasmafront:block/purifier_t3_on",
+  "textures": {
+    "front": "miasmafront:block/purifier/brass/front_idle"
+  }
+}

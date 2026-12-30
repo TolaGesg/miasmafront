@@ -1,0 +1,9 @@
+{
+  "entities": [
+    "minecraft:player"
+  ],
+  "slots": [
+    "gas_mask",
+    "miasma_detector"
+  ]
+}

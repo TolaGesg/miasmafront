@@ -1,0 +1,15 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "ABA",
+    "   "
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "P": { "item": "create:propeller" },
+    "A": { "item": "create:andesite_alloy" },
+    "B": { "item": "minecraft:redstone_block" }
+  },
+  "result": { "id": "miasmafront:chip_strength_1", "count": 1 }
+}

@@ -1,0 +1,12 @@
+﻿{
+  "type": "create:compacting",
+  "ingredients": [
+    { "item": "create:iron_sheet" },
+    { "tag": "minecraft:coals" },
+    { "tag": "minecraft:coals" },
+    { "item": "minecraft:dried_kelp" }
+  ],
+  "results": [
+    { "id": "miasmafront:air_filter", "count": 2 }
+  ]
+}

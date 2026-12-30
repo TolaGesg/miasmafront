@@ -1,0 +1,18 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BEB",
+    "MTU",
+    "CPC"
+  ],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "E": { "item": "create:encased_fan" },
+    "M": { "item": "create:precision_mechanism" },
+    "T": { "item": "create:fluid_tank" },
+    "U": { "item": "create:electron_tube" },
+    "C": { "item": "create:brass_casing" },
+    "P": { "item": "miasmafront:purifier_t2" }
+  },
+  "result": { "id": "miasmafront:purifier_t3", "count": 1 }
+}

@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SBS",
+    "EME",
+    "BFP"
+  ],
+  "key": {
+    "S": { "item": "create:sturdy_sheet" },
+    "B": { "item": "create:brass_sheet" },
+    "E": { "item": "create:electron_tube" },
+    "M": { "item": "miasmafront:gas_mask_t2" },
+    "F": { "item": "miasmafront:catalytic_canister" },
+    "P": { "item": "create:precision_mechanism" }
+  },
+  "result": { "id": "miasmafront:gas_mask_t3", "count": 1 }
+}

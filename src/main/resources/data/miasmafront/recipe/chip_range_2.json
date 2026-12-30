@@ -1,0 +1,15 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IEI",
+    "QCQ",
+    "   "
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "E": { "item": "create:electron_tube" },
+    "Q": { "item": "minecraft:quartz" },
+    "C": { "item": "miasmafront:chip_range_1" }
+  },
+  "result": { "id": "miasmafront:chip_range_2", "count": 1 }
+}

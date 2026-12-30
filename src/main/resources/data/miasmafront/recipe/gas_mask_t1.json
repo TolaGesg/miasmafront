@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LAL",
+    "GIG",
+    "KFK"
+  ],
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "A": { "item": "create:andesite_alloy" },
+    "G": { "item": "minecraft:glass_pane" },
+    "I": { "item": "create:iron_sheet" },
+    "K": { "item": "minecraft:dried_kelp" },
+    "F": { "item": "miasmafront:air_filter" }
+  },
+  "result": { "id": "miasmafront:gas_mask_t1", "count": 1 }
+}

@@ -1,0 +1,16 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BPB",
+    "RCR",
+    " X "
+  ],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "P": { "item": "create:precision_mechanism" },
+    "R": { "item": "minecraft:blaze_rod" },
+    "C": { "item": "miasmafront:chip_strength_2" },
+    "X": { "item": "miasmafront:miasma_crystal" }
+  },
+  "result": { "id": "miasmafront:chip_strength_3", "count": 1 }
+}

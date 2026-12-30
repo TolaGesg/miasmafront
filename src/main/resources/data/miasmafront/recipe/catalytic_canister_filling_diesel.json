@@ -1,0 +1,10 @@
+﻿{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "miasmafront:treated_filter" },
+    { "type": "neoforge:tag", "amount": 250, "tag": "c:diesel" }
+  ],
+  "results": [
+    { "id": "miasmafront:catalytic_canister" }
+  ]
+}

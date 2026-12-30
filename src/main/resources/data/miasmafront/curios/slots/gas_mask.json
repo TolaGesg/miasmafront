@@ -1,0 +1,9 @@
+{
+  "size": 1,
+  "order": 40,
+  "icon": "curios:slot/empty_gas_mask_slot",
+  "render_toggle": false,
+  "validators": [
+    "curios:tag"
+  ]
+}

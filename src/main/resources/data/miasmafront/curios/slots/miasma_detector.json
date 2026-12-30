@@ -1,0 +1,9 @@
+{
+  "size": 1,
+  "order": 41,
+  "icon": "miasmafront:slot/empty_detector_slot",
+  "render_toggle": false,
+  "validators": [
+    "curios:tag"
+  ]
+}

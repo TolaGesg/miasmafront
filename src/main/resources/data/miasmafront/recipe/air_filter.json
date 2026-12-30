@@ -1,0 +1,14 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "PCP",
+    " I "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_nugget" },
+    "P": { "item": "minecraft:paper" },
+    "C": { "tag": "minecraft:coals" }
+  },
+  "result": { "id": "miasmafront:air_filter", "count": 1 }
+}

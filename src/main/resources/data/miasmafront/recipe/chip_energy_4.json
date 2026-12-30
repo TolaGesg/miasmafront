@@ -1,0 +1,16 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "XCX",
+    " D "
+  ],
+  "key": {
+    "S": { "item": "create:sturdy_sheet" },
+    "N": { "item": "minecraft:netherite_scrap" },
+    "X": { "item": "miasmafront:miasma_crystal" },
+    "C": { "item": "miasmafront:chip_energy_3" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": { "id": "miasmafront:chip_energy_4", "count": 1 }
+}

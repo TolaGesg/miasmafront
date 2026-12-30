@@ -1,0 +1,16 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BPB",
+    "ECE",
+    " X "
+  ],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "P": { "item": "create:precision_mechanism" },
+    "E": { "item": "minecraft:ender_pearl" },
+    "C": { "item": "miasmafront:chip_range_2" },
+    "X": { "item": "miasmafront:miasma_crystal" }
+  },
+  "result": { "id": "miasmafront:chip_range_3", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "miasmafront:gas_mask_t1",
+    "miasmafront:gas_mask_t2",
+    "miasmafront:gas_mask_t3"
+  ]
+}
